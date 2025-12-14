@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+ccxt
+pandas
+pandas_ta
+sqlalchemy
+python-dotenv
+pydantic
+requests

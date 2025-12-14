@@ -1,0 +1,33 @@
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
+
+# Upbit API Keys
+UPBIT_ACCESS_KEY = os.getenv("UPBIT_ACCESS_KEY", "YOUR_ACCESS_KEY")
+UPBIT_SECRET_KEY = os.getenv("UPBIT_SECRET_KEY", "YOUR_SECRET_KEY")
+
+# Trading Settings
+TIMEFRAME = "15m"
+TRADE_AMOUNT_KRW = 10000
+STOP_LOSS_PCT = -0.03
+TAKE_PROFIT_PCT = 0.07
+
+# Strategy Settings
+RSI_PERIOD = 14
+RSI_OVERSOLD = 30
+RSI_OVERBOUGHT = 70
+
+BB_PERIOD = 20
+BB_STD = 2
+
+MACD_FAST = 12
+MACD_SLOW = 26
+MACD_SIGNAL = 9
+
+SMA_SHORT = 5
+SMA_LONG = 20
+
+STOCH_K = 14
+STOCH_D = 3
+STOCH_SMOOTH = 3

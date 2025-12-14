@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-bg: rgba(15, 23, 42, 0.6);
+  --neon-blue: #3b82f6;
+  --neon-purple: #8b5cf6;
+}
+
+body {
+  background-color: #020617;
+  /* Slate 950 */
+  background-image:
+    radial-gradient(circle at 15% 50%, rgba(59, 130, 246, 0.08), transparent 25%),
+    radial-gradient(circle at 85% 30%, rgba(139, 92, 246, 0.08), transparent 25%);
+  color: #f8fafc;
+  /* Slate 50 */
+  font-family: 'Outfit', sans-serif;
+  min-height: 100vh;
+}
+
+@layer components {
+  .glass-panel {
+    @apply bg-slate-900/60 backdrop-blur-xl border border-white/5 shadow-xl;
+  }
+
+  .glass-card {
+    @apply bg-slate-800/40 backdrop-blur-md border border-white/5 rounded-2xl transition-all duration-300 hover:bg-slate-800/60 hover:border-white/10 hover:shadow-lg hover:shadow-blue-500/5;
+  }
+
+  .nav-link {
+    @apply flex items-center px-4 py-2 rounded-lg text-slate-400 hover:text-white hover:bg-white/5 transition-all duration-200;
+  }
+
+  .nav-link.active {
+    @apply text-blue-400 bg-blue-500/10 border border-blue-500/20;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
